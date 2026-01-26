@@ -17,6 +17,7 @@ import java.util.UUID;
 @EntityListeners(AuditingEntityListener.class)
 @Getter
 @Setter
+@Table(name = "patient")
 public class Patient {
 
     @Id
